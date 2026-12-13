@@ -1,5 +1,9 @@
 # TELESONIC
 
+<p align="center">
+  <img src="assets/telesonic-banner.svg" alt="TELESONIC — Retro Teletext Music Service" width="100%">
+</p>
+
 **A retro-inspired teletext music service.**
 
 TELESONIC is a browser-based music player experiment built around the look and feel of classic teletext, broadcast interfaces, and vintage computer displays. It combines a music-listening interface with colourful CRT-inspired visuals and interactive station-style screens.
