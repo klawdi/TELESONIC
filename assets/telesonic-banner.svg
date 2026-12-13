@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050816"/><stop offset=".55" stop-color="#10142b"/><stop offset="1" stop-color="#02040c"/></linearGradient>
+ <linearGradient id="shine" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".16"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 4.5H4" stroke="#fff" stroke-opacity=".09"/></pattern>
+</defs>
+<rect width="1600" height="520" fill="url(#bg)"/>
+<rect x="18" y="18" width="1564" height="484" rx="18" fill="none" stroke="#1c5eff" stroke-width="4"/>
+<rect x="26" y="26" width="1548" height="468" rx="12" fill="none" stroke="#ff2a9d" stroke-opacity=".65"/>
+<rect x="38" y="42" width="1524" height="42" fill="#ff5a18"/>
+<text x="64" y="71" font-family="monospace" font-size="24" font-weight="bold" fill="#080808">TELESONIC</text>
+<text x="800" y="71" text-anchor="middle" font-family="monospace" font-size="20" letter-spacing="7" fill="#080808">WORLD MUSIC SERVICE</text>
+<text x="1530" y="71" text-anchor="end" font-family="monospace" font-size="20" fill="#080808">CH. 100</text>
+<g transform="translate(62 126)">
+ <rect width="1476" height="10" fill="#fff"/>
+ <rect y="16" width="1476" height="9" fill="#1be5d5"/>
+ <rect y="31" width="1476" height="8" fill="#253cff"/>
+</g>
+<g transform="translate(92 190)" filter="url(#glow)">
+ <rect x="0" y="18" width="210" height="160" rx="14" fill="#090d19" stroke="#b9c9ff" stroke-width="7"/>
+ <rect x="18" y="36" width="174" height="122" fill="#101c45"/>
+ <rect x="24" y="42" width="27" height="110" fill="#fff"/><rect x="51" y="42" width="27" height="110" fill="#ffe600"/><rect x="78" y="42" width="27" height="110" fill="#00d8e9"/><rect x="105" y="42" width="27" height="110" fill="#00dc54"/><rect x="132" y="42" width="27" height="110" fill="#e800e8"/><rect x="159" y="42" width="27" height="110" fill="#ff3028"/>
+ <path d="M104 18V-20M104-20L65-58M104-20L143-58" fill="none" stroke="#dbe6ff" stroke-width="7"/>
+ <circle cx="234" cy="58" r="9" fill="#ffcc00"/><circle cx="234" cy="98" r="9" fill="#00e6ff"/>
+ <text x="105" y="215" text-anchor="middle" font-family="monospace" font-size="17" fill="#b8c7ff">ANALOG SIGNAL / 1987</text>
+</g>
+<g text-anchor="middle" font-family="monospace" font-weight="bold">
+ <text x="855" y="278" font-size="112" letter-spacing="-7" fill="#fff" stroke="#0b1026" stroke-width="3">TELESONIC</text>
+ <text x="855" y="278" font-size="112" letter-spacing="-7" fill="none" stroke="#1ce7d9" stroke-width="2" opacity=".9" transform="translate(4 0)">TELESONIC</text>
+ <text x="855" y="332" font-size="28" letter-spacing="10" fill="#f7f7ff">MUSIC • TELETEXT • FOREVER</text>
+ <text x="855" y="382" font-size="19" letter-spacing="5" fill="#ffb52c">THE ULTIMATE MUSIC EXPERIENCE</text>
+</g>
+<g transform="translate(1250 188)" fill="none" stroke="#10e8e0" stroke-width="8" filter="url(#glow)">
+ <path d="M40 120V35l100-25v105"/>
+ <ellipse cx="22" cy="126" rx="30" ry="19" stroke="#ff3dbb"/><ellipse cx="122" cy="112" rx="30" ry="19" stroke="#ff3dbb"/>
+ <path d="M42 65L140 40" stroke="#ffde00"/>
+</g>
+<rect x="60" y="424" width="1480" height="46" fill="#05060b" stroke="#606c9b" stroke-width="2"/>
+<g font-family="monospace" font-size="24" font-weight="bold" text-anchor="middle">
+ <text x="175" y="455" fill="#ff5555">101  MUSIC</text><text x="460" y="455" fill="#48f16a">202  RADIO</text><text x="755" y="455" fill="#ffe44b">303  ARCHIVE</text><text x="1060" y="455" fill="#39dfff">404  GAMES</text><text x="1390" y="455" fill="#e85cff">888  MORE</text>
+</g>
+<g transform="translate(62 486)" fill="#16d9ff">
+ <rect x="0" y="-8" width="10" height="8"/><rect x="16" y="-31" width="10" height="31"/><rect x="32" y="-26" width="10" height="26"/><rect x="48" y="-20" width="10" height="20"/><rect x="64" y="-13" width="10" height="13"/><rect x="80" y="-32" width="10" height="32"/><rect x="96" y="-23" width="10" height="23"/><rect x="112" y="-13" width="10" height="13"/><rect x="128" y="-29" width="10" height="29"/><rect x="144" y="-17" width="10" height="17"/><rect x="160" y="-31" width="10" height="31"/><rect x="176" y="-17" width="10" height="17"/><rect x="192" y="-29" width="10" height="29"/><rect x="208" y="-13" width="10" height="13"/><rect x="224" y="-23" width="10" height="23"/><rect x="240" y="-32" width="10" height="32"/><rect x="256" y="-13" width="10" height="13"/><rect x="272" y="-20" width="10" height="20"/><rect x="288" y="-26" width="10" height="26"/><rect x="304" y="-31" width="10" height="31"/><rect x="320" y="-8" width="10" height="8"/><rect x="336" y="-11" width="10" height="11"/><rect x="352" y="-13" width="10" height="13"/><rect x="368" y="-14" width="10" height="14"/><rect x="384" y="-14" width="10" height="14"/><rect x="400" y="-13" width="10" height="13"/><rect x="416" y="-11" width="10" height="11"/><rect x="432" y="-8" width="10" height="8"/><rect x="448" y="-31" width="10" height="31"/><rect x="464" y="-26" width="10" height="26"/><rect x="480" y="-20" width="10" height="20"/><rect x="496" y="-13" width="10" height="13"/><rect x="512" y="-32" width="10" height="32"/><rect x="528" y="-23" width="10" height="23"/><rect x="544" y="-13" width="10" height="13"/><rect x="560" y="-29" width="10" height="29"/><rect x="576" y="-17" width="10" height="17"/><rect x="592" y="-31" width="10" height="31"/><rect x="608" y="-17" width="10" height="17"/><rect x="624" y="-29" width="10" height="29"/><rect x="640" y="-13" width="10" height="13"/><rect x="656" y="-23" width="10" height="23"/><rect x="672" y="-32" width="10" height="32"/><rect x="688" y="-13" width="10" height="13"/><rect x="704" y="-20" width="10" height="20"/><rect x="720" y="-26" width="10" height="26"/><rect x="736" y="-31" width="10" height="31"/><rect x="752" y="-8" width="10" height="8"/><rect x="768" y="-11" width="10" height="11"/><rect x="784" y="-13" width="10" height="13"/><rect x="800" y="-14" width="10" height="14"/><rect x="816" y="-14" width="10" height="14"/><rect x="832" y="-13" width="10" height="13"/><rect x="848" y="-11" width="10" height="11"/><rect x="864" y="-8" width="10" height="8"/><rect x="880" y="-31" width="10" height="31"/><rect x="896" y="-26" width="10" height="26"/><rect x="912" y="-20" width="10" height="20"/><rect x="928" y="-13" width="10" height="13"/><rect x="944" y="-32" width="10" height="32"/><rect x="960" y="-23" width="10" height="23"/><rect x="976" y="-13" width="10" height="13"/><rect x="992" y="-29" width="10" height="29"/><rect x="1008" y="-17" width="10" height="17"/><rect x="1024" y="-31" width="10" height="31"/><rect x="1040" y="-17" width="10" height="17"/><rect x="1056" y="-29" width="10" height="29"/><rect x="1072" y="-13" width="10" height="13"/><rect x="1088" y="-23" width="10" height="23"/><rect x="1104" y="-32" width="10" height="32"/><rect x="1120" y="-13" width="10" height="13"/><rect x="1136" y="-20" width="10" height="20"/><rect x="1152" y="-26" width="10" height="26"/><rect x="1168" y="-31" width="10" height="31"/><rect x="1184" y="-8" width="10" height="8"/><rect x="1200" y="-11" width="10" height="11"/><rect x="1216" y="-13" width="10" height="13"/><rect x="1232" y="-14" width="10" height="14"/><rect x="1248" y="-14" width="10" height="14"/><rect x="1264" y="-13" width="10" height="13"/><rect x="1280" y="-11" width="10" height="11"/><rect x="1296" y="-8" width="10" height="8"/><rect x="1312" y="-31" width="10" height="31"/><rect x="1328" y="-26" width="10" height="26"/><rect x="1344" y="-20" width="10" height="20"/><rect x="1360" y="-13" width="10" height="13"/><rect x="1376" y="-32" width="10" height="32"/><rect x="1392" y="-23" width="10" height="23"/><rect x="1408" y="-13" width="10" height="13"/><rect x="1424" y="-29" width="10" height="29"/>
+</g>
+<rect width="1600" height="520" fill="url(#scan)"/><rect width="1600" height="520" fill="url(#shine)"/>
+</svg>
